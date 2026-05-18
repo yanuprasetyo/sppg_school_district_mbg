@@ -1,0 +1,23 @@
+# Data mentah — jangan diupload (ukuran besar & lisensi instansi)
+*.xlsx
+*.xls
+*.csv
+
+# Output grafik & tabel — bisa diregenerasi dari kode
+*.png
+*.pdf
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# renv (opsional — hapus baris ini jika menggunakan renv)
+renv/
+renv.lock
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "Jika Anda menggunakan kode ini, mohon sitasi sebagai berikut."
+type: software
+title: "Analisis Ketimpangan Distribusi Dapur SPPG di Indonesia"
+abstract: >
+  Kode R untuk menganalisis ketimpangan distribusi 27.427 dapur Satuan
+  Pelayanan Pemenuhan Gizi (SPPG) program Makan Bergizi Gratis di Indonesia
+  menggunakan tiga dimensi pengukuran: jumlah absolut, rasio per penduduk,
+  dan rasio per satuan pendidikan sasaran MBG.
+authors:
+  - family-names: "[Nama Belakang]"
+    given-names: "[Nama Depan]"
+    affiliation: "[Institusi]"
+    email: "[Email]"
+repository-code: "https://github.com/yanuprasetyo/sppg-analysis"
+license: MIT
+version: "1.0.0"
+date-released: "2026-05-18"
+keywords:
+  - SPPG
+  - Makan Bergizi Gratis
+  - MBG
+  - indeks Gini
+  - ketimpangan wilayah
+  - satuan pendidikan
+  - Indonesia
+  - R
+preferred-citation:
+  type: article
+  title: >
+    Ketimpangan Distribusi Dapur Satuan Pelayanan Pemenuhan Gizi (SPPG)
+    di Indonesia: Analisis Tiga Dimensi Berbasis Populasi dan Satuan
+    Pendidikan
+  authors:
+    - family-names: "[Nama Belakang]"
+      given-names: "[Nama Depan]"
+      affiliation: "[Institusi]"
+  journal: "[Nama Jurnal]"
+  year: 2026
+  url: "https://github.com/yanuprasetyo/sppg-analysis"
