@@ -132,13 +132,6 @@ renv::restore()   # pulihkan versi yang sama di komputer lain
 
 ## Sitasi
 
-Jika Anda menggunakan kode atau data dalam penelitian, mohon sitasi:
-
-```
-[Nama Penulis]. (2026). Ketimpangan Distribusi Dapur Satuan Pelayanan
-Pemenuhan Gizi (SPPG) di Indonesia: Analisis Tiga Dimensi Berbasis
-Populasi dan Satuan Pendidikan. [Nama Jurnal].
-https://github.com/yanuprasetyo/sppg-analysis
 ```
 
 Format BibTeX tersedia di file `CITATION.cff`.
@@ -157,6 +150,6 @@ masing-masing instansi dan **tidak disertakan** dalam repository ini.
 ## Kontak & Kontribusi
 
 - **Issues**: [github.com/yanuprasetyo/sppg-analysis/issues](https://github.com/yanuprasetyo/sppg-analysis/issues)
-- **Email**: [isi email Anda]
+- **Email**: [yanu005@brin.go.id | yanuprasetyo85@gmail.com]
 
 Pull request dan masukan analisis sangat disambut.
